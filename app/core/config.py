@@ -1,0 +1,18 @@
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    # App info
+    APP_NAME:str = "GenAI Conversational Assistant"
+    APP_VERSION:str = "1.0.0"
+    ENVIRONMENT:str = "development"
+
+    #Pydantic settings configuration
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+
+settings = Settings()
