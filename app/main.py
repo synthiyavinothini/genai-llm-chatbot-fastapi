@@ -1,11 +1,12 @@
 
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI
 from app.api.routes.health import health_router
+from app.core.config import settings
 
 app = FastAPI(
-    title="Conversational Chat Assistant",
-    description="A conversational AI chat assistant",
-    version="1.0.0"
+    title=settings.APP_NAME,
+    description=settings.description,
+    version=settings.APP_VERSION,
 )
 
 app.include_router(health_router)
