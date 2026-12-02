@@ -7,7 +7,7 @@ class Settings(BaseSettings):
     APP_NAME:str = "GenAI Conversational Assistant"
     APP_VERSION:str = "1.0.0"
     ENVIRONMENT:str = "development"
-    description:str = "GenAI Conversational Assistant"
+    APP_DESCRIPTION:str = "GenAI Conversational Assistant"
 
     #Pydantic settings configuration
     model_config = SettingsConfigDict(

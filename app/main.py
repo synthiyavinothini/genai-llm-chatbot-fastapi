@@ -5,7 +5,7 @@ from app.core.config import settings
 
 app = FastAPI(
     title=settings.APP_NAME,
-    description=settings.description,
+    description=settings.APP_DESCRIPTION,
     version=settings.APP_VERSION,
 )
 
