@@ -10,4 +10,6 @@ class ChatRequest(BaseModel):
 class ChatResponse(BaseModel):
     conversation_id : UUID   
     user_message : str
-    assistant_message : str 
+    assistant_message : str
+    
+     
