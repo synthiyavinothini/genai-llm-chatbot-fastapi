@@ -18,7 +18,7 @@ async def generate_response(
     )
     assistant_message = response.choices[0].message.content
 
-    if assistant_message is None:
+    if not assistant_message or not assistant_message.strip():
         raise RuntimeError("Groq returned an empty response")
 
     return assistant_message
